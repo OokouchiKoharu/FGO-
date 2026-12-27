@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>宝具ボイスクイズ</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="js/characters.js" defer></script>
+    <script src="js/common.js" defer></script>
+    <script src="js/specialVoice.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =========================
+         ヘッダー
+    ========================= -->
+    <header class="site-header">
+
+    <div class="logo">FGOクイズ</div>
+
+    <!-- 一覧メニュー -->
+    <div class="header-menu">
+
+        <button id="menu-button" class="menu-button">
+            一覧
+        </button>
+
+        <nav id="quiz-menu" class="quiz-menu" hidden>
+            <a href="プロフィールクイズ.html">プロフィールクイズ</a>
+            <a href="スキルクイズ.html">スキルクイズ</a>
+            <a href="宝具クイズ.html">宝具クイズ</a>
+            <a href="宝具ボイスクイズ.html">宝具ボイスクイズ</a>
+            <a href="勝利ボイスクイズ.html">勝利ボイスクイズ</a>
+            <a href="敗北ボイスクイズ.html">敗北ボイスクイズ</a>
+        </nav>
+
+    </div>
+
+</header>
+    <main>
+
+        <h1>宝具ボイスクイズ</h1>
+
+        <!-- =========================
+           ボイス一覧
+        ========================= -->
+        <section id="specialVoice-display">
+            <!-- JavaScriptでボイスを表示する -->
+        </section>
+        <button type="button" id="specialVoice-hint-button">
+         次のヒントを表示
+        </button>
+
+        <!-- =========================
+             キャラクター選択
+        ========================= -->
+        <section class="answer-area">
+
+            <h2>キャラクターを選択</h2>
+
+            <input
+                type="text"
+                id="specialVoice-character-input"
+                placeholder="キャラクター名を入力"
+                autocomplete="off"
+            >
+
+            <div
+                id="specialVoice-character-list"
+                class="character-list"
+                hidden
+            >
+                <!-- JavaScriptでキャラクター一覧を表示する -->
+            </div>
+
+            <button type="button" id="specialVoice-answer-button">
+                回答
+            </button>
+
+            <button
+                type="button"
+                id="specialVoice-show-answer-button"
+                hidden
+            >
+                答えを見る
+            </button>
+
+            <!-- =========================
+                 回答結果
+            ========================= -->
+            <div id="specialVoice-result" hidden>
+
+                <h2 id="specialVoice-result-message"></h2>
+
+                <img
+                    id="specialVoice-result-image"
+                    src=""
+                    alt="正解キャラクター"
+                    hidden
+                >
+
+                <button
+                    type="button"
+                    id="specialVoice-next-button"
+                    hidden
+                >
+                    次の問題
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
