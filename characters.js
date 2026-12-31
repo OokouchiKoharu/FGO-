@@ -8,7 +8,7 @@ const characters = [
         id: "char001",
         name: "アルトリア・ペンドラゴン",
         icon: "images/icon/Arutoria_Penndoragonn I.webp",
-        image: "images/whole body/Arutpria_Penndoragonn Z.webp"
+        image: "images/whole body/Arutoria_Penndoragonn Z.webp"
     },
     {
         id: "char002",
@@ -51,7 +51,7 @@ const characters = [
         name: "アーサー・ペンドラゴン",
         aliases:["プロトアーサー"],
         icon: "images/icon/A-sa-_Penndoragonn I.webp",
-        image: "images/whole body/A-sa_Penndoragonn Z.webp"
+        image: "images/whole body/A-sa-_Penndoragonn Z.webp"
     },
     {
         id: "char009",
@@ -76,7 +76,7 @@ const characters = [
         id: "char012",
         name: "ディオスクロイ",
         aliases:["ポルクス","カストロ"],
-        icon: icon: "images/icon/Deliosukuroi I.webp",
+        icon:"images/icon/Deliosukuroi I.webp",
         image: "images/whole body/Deliosukuroi Z.webp"
     },
     {
@@ -94,8 +94,8 @@ const characters = [
     {
         id: "char015",
         name: "沖田総司［オルタ-水着］",
-        icon: "images/icon/Okitasouji[oruta-mizugi] I.webp",
-        image: "images/whole body/Okitasouji[oruta-mizugi] Z.webp"
+        icon: "images/icon/Okitasouji[oruta_mizugi] I.webp",
+        image: "images/whole body/Okitasouji[oruta_mizugi] Z.webp"
     },
     {
         id: "char016",
