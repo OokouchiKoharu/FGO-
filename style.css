@@ -460,6 +460,7 @@ button:disabled {
 
     body {
         padding: 12px;
+        font-size: 14px;
     }
 
     /* クイズ選択ボタン */
@@ -521,7 +522,8 @@ button:disabled {
     }
 
     [id$="-result-image"] {
-        max-height: 250px;
+    max-width: 100%;
+    max-height: 550px;
     }
 
     [id$="-next-button"] {
