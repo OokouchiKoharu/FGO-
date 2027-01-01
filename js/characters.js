@@ -7,107 +7,107 @@ const characters = [
     {
         id: "char001",
         name: "アルトリア・ペンドラゴン",
-        icon: "images/アイコン/アルトリア・ペンドラゴン　アイコン.webp",
-        image: "images/全身/アルトリア・ペンドラゴン　全身.webp"
+        icon: "images/icon/Arutoria_Penndoragonn I.webp",
+        image: "images/whole body/Arutoria_Penndoragonn Z.webp"
     },
     {
         id: "char002",
         name: "アルテラ",
-        icon: "images/アイコン/アルテラ　アイコン.webp",
-        image: "images/全身/アルテラ　全身.webp"
+        icon: "images/icon/Arutera I.webp",
+        image: "images/whole body/Arutera Z.webp"
     },
     {
         id: "char003",
         name: "沖田総司",
-        icon: "images/アイコン/沖田総司　アイコン.webp",
-        image: "images/全身/沖田総司　全身.webp"
+        icon: "images/icon/Okitasouji I.webp",
+        image: "images/whole body/Okitasouji Z.webp"
     },
     {
         id: "char004",
         name: "モードレッド",
-        icon: "images/アイコン/モードレッド　アイコン.webp",
-        image: "images/全身/モードレッド　全身.webp"
+        icon: "images/icon/Mo-doreddo I.webp",
+        image: "images/whole body/Mo-doreddo Z.webp"
     },
     {
         id: "char005",
         name: "ネロ・クラウディウス [ブライド]",
-        icon: "images/アイコン/ネロ・クラウディウス [ブライド]　アイコン.webp",
-        image: "images/全身/ネロ・クラウディウス [ブライド]　全身.webp"
+        icon: "images/icon/Nero_Kuraudeliusu[buraido] I.webp",
+        image: "images/whole body/Nero_Kuraudeliusu[buraido] Z.webp"
     },
     {
         id: "char006",
         name: "両儀式",
-        icon: "images/アイコン/両儀式　アイコン.webp",
-        image: "images/全身/両儀式　全身.webp"
+        icon: "images/icon/Ryougishiki I.webp",
+        image: "images/whole body/Ryougishiki Z.webp"
     },
     {
         id: "char007",
         name: "宮本武蔵",
-        icon: "images/アイコン/宮本武蔵　アイコン.webp",
-        image: "images/全身/宮本武蔵　全身.webp"
+        icon: "images/icon/Miyamotomusashi I.webp",
+        image: "images/whole body/Miyamotomusashi Z.webp"
     },
     {
         id: "char008",
         name: "アーサー・ペンドラゴン",
         aliases:["プロトアーサー"],
-        icon: "images/アイコン/アーサー・ペンドラゴン　アイコン.webp",
-        image: "images/全身/アーサー・ペンドラゴン　全身.webp"
+        icon: "images/icon/A-sa-_Penndoragonn I.webp",
+        image: "images/whole body/A-sa-_Penndoragonn Z.webp"
     },
     {
         id: "char009",
         name: "シグルド",
-        icon: "images/アイコン/シグルド　アイコン.webp",
-        image: "images/全身/シグルド　全身.webp"
+        icon: "images/icon/Shigurudo I.webp",
+        image: "images/whole body/Shigurudo Z.webp"
     },
     {
         id: "char010",
         name: "紅閻魔",
-        icon: "images/アイコン/紅閻魔　アイコン.webp",
-        image: "images/全身/紅閻魔　全身.webp"
+        icon: "images/icon/Beniennma I.webp",
+        image: "images/whole body/Beniennma Z.webp"
     },
     {
         id: "char011",
         name: "アストルフォ [セイバー]",
         aliases:["剣トルフォ"],
-        icon: "images/アイコン/アストルフォ [セイバー]　アイコン.webp",
-        image: "images/全身/アストルフォ [セイバー]　全身.webp"
+        icon: "images/icon/Asutoruhulo[seiba-] I.webp",
+        image: "images/whole body/Asutoruhulo[seiba-] Z.webp"
     },
     {
         id: "char012",
         name: "ディオスクロイ",
         aliases:["ポルクス","カストロ"],
-        icon: "images/アイコン/ディオスクロイ　アイコン.webp",
-        image: "images/全身/ディオスクロイ　全身.webp"
+        icon:"images/icon/Deliosukuroi I.webp",
+        image: "images/whole body/Deliosukuroi Z.webp"
     },
     {
         id: "char013",
         name: "伊吹童子",
-        icon: "images/アイコン/伊吹童子　アイコン.webp",
-        image: "images/全身/伊吹童子　全身.webp"
+        icon: "images/icon/Ibukidouji I.webp",
+        image: "images/whole body/Ibukidouji Z.webp"
     },
     {
         id: "char014",
         name: "千子村正",
-        icon: "images/アイコン/千子村正　アイコン.webp",
-        image: "images/全身/千子村正　全身.webp"
+        icon: "images/icon/Sennjimuramasa I.webp",
+        image: "images/whole body/Sennjimuramasa Z.webp"
     },
     {
         id: "char015",
         name: "沖田総司［オルタ-水着］",
-        icon: "images/アイコン/沖田総司［オルタ-水着］　アイコン.webp",
-        image: "images/全身/沖田総司［オルタ-水着］　全身.webp"
+        icon: "images/icon/Okitasouji[oruta_mizugi] I.webp",
+        image: "images/whole body/Okitasouji[oruta_mizugi] Z.webp"
     },
     {
         id: "char016",
         name: "徴姉妹",
-        icon: "images/アイコン/徴姉妹　アイコン.webp",
-        image: "images/全身/徴姉妹　全身.webp"
+        icon: "images/icon/Tyoushimai I.webp",
+        image: "images/whole body/Tyoushimai Z.webp"
     },
     {
         id: "char017",
         name: "シャルルマーニュ",
-        icon: "images/アイコン/シャルルマーニュ　アイコン.webp",
-        image: "images/全身/シャルルマーニュ　全身.webp"
+        icon: "images/icon/Syaruruma-nyu I.webp",
+        image: "images/whole body/Syaruruma-nyu Z.webp"
     },
 ];
 
